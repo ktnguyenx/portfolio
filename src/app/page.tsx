@@ -60,13 +60,13 @@ export default function Home() {
       {/* Subtle Astronomical Meridian Hairlines */}
       <div
         aria-hidden="true"
-        className="pointer-events-none fixed inset-0 mx-auto max-w-6xl px-6 md:px-12 opacity-20"
+        className="pointer-events-none fixed inset-0 mx-auto max-w-6xl px-6 opacity-20 md:px-12"
       >
         <div className="h-full w-full border-x border-[#E8D5B5]/15" />
       </div>
 
       {/* Minimal Transparent Top Navbar */}
-      <header className="relative z-20 mx-auto max-w-6xl px-6 md:px-12 pt-8 pb-6">
+      <header className="relative z-20 mx-auto max-w-6xl px-6 pt-8 pb-6 md:px-12">
         <nav aria-label="Primary Navigation" className="flex items-center justify-between">
           <a
             href="#"
@@ -78,7 +78,7 @@ export default function Home() {
             </span>
           </a>
 
-          <div className="flex items-center gap-6 md:gap-8 text-[13px]">
+          <div className="flex items-center gap-6 text-[13px] md:gap-8">
             <a
               href="#works"
               className="text-[#9BA4C2] transition-colors hover:text-[#F4EFE6]"
@@ -110,7 +110,6 @@ export default function Home() {
       </header>
 
       <main className="relative z-10 mx-auto max-w-6xl px-6 md:px-12">
-
         {/* Hero Section */}
         <section
           aria-labelledby="hero-title"
@@ -130,9 +129,9 @@ export default function Home() {
             </p>
 
             <p className="max-w-prose text-[15px] leading-relaxed text-[#9BA4C2]">
-              Computer Science &amp; Statistics student at Bryn Mawr College
-              (currently at AIT Budapest) exploring the seam between algorithmic
-              craft, tactile typography, and calm tools for thought.
+              CS &amp; Statistics student at Bryn Mawr College, currently studying
+              abroad at AIT Budapest. I build interactive web tools, generative
+              graphics, and data-driven apps.
             </p>
 
             <div className="flex flex-wrap items-center gap-4 pt-2">
@@ -270,14 +269,13 @@ export default function Home() {
               </h2>
             </div>
             <p className="max-w-sm text-[13px] leading-relaxed text-[#9BA4C2]">
-              Four instruments and creative systems built across generative
-              graphics, social product design, NLP pipelines, and personal
-              knowledge archives.
+              Four projects built across generative graphics, social product
+              design, NLP pipelines, and personal knowledge archives.
             </p>
           </div>
 
           <div className="grid grid-cols-1 items-stretch gap-8 md:grid-cols-2">
-            {/* PLATE 01 — AlgoArt Creator Studio (Live Interactive Canvas) */}
+            {/* PLATE 01 — AlgoArt Creator Studio */}
             <article className="group relative flex h-full flex-col justify-between gap-6 rounded-xs border border-[#E8D5B5]/20 bg-[#131A33]/80 p-7 transition-colors hover:border-[#E8D5B5]/50">
               <CornerTicks />
               <div className="flex flex-col gap-4">
@@ -296,7 +294,6 @@ export default function Home() {
                   </Link>
                 </header>
 
-                {/* Stays unlinked so clicking the Weave Wheel doesn't navigate away */}
                 <AlgoArtWeave />
 
                 <Link href="/works/algoart" className="flex flex-col gap-2 pt-1">
@@ -304,10 +301,9 @@ export default function Home() {
                     AlgoArt Creator Studio
                   </h3>
                   <p className="text-[15px] leading-relaxed text-[#9BA4C2]">
-                    Generative tartan weaving tool (algTartan) and modular web
-                    studio co-authored with Prof. Michael Wehar, featuring
-                    Uint8Array grid optimization and O(1) pre-generated hex
-                    dictionaries.
+                    Generative tartan module (algTartan) and Creator Studio
+                    updates co-authored with Prof. Michael Wehar, including
+                    Uint8Array grid optimization and O(1) hex lookup tables.
                   </p>
                 </Link>
               </div>
@@ -323,8 +319,11 @@ export default function Home() {
               </footer>
             </article>
 
-            {/* PLATE 02 — Swavi (Architectural Concert Passport SVG) */}
-            <article className="group relative flex h-full flex-col justify-between gap-6 rounded-xs border border-[#E8D5B5]/20 bg-[#131A33]/80 p-7 transition-colors hover:border-[#E8D5B5]/50">
+            {/* PLATE 02 — Swavi */}
+            <Link
+              href="/works/swavi"
+              className="group relative flex h-full flex-col justify-between gap-6 rounded-xs border border-[#E8D5B5]/20 bg-[#131A33]/80 p-7 transition-colors hover:border-[#E8D5B5]/50"
+            >
               <CornerTicks />
               <div className="flex flex-col gap-4">
                 <header className="flex items-center justify-between gap-4">
@@ -428,20 +427,20 @@ export default function Home() {
                     Swavi
                   </h3>
                   <p className="text-[15px] leading-relaxed text-[#9BA4C2]">
-                    Music-synced concert fashion and live-event outfit social
-                    platform featuring SMS venue boards and ticket-stub
+                    Concert and live-music outfit social platform with daily
+                    song/theme challenges, This-or-That polls, and event/artist
                     collections.
                   </p>
                 </div>
               </div>
 
               <footer className="flex items-center justify-between gap-4 border-t border-[#E8D5B5]/15 pt-4 font-mono text-xs tracking-wider">
-                <span className="text-[#9BA4C2]">2026 · BRANDING / UI-UX / NEXT.JS</span>
-                <span className="text-[#E8D5B5]">CASE STUDY</span>
+                <span className="text-[#9BA4C2]">2026 · BRANDING / UI-UX / FRONT-END</span>
+                <span className="text-[#E8D5B5]">CASE STUDY →</span>
               </footer>
-            </article>
+            </Link>
 
-            {/* PLATE 03 — Resume Keyword Analyzer (Lexical Diff SVG) */}
+            {/* PLATE 03 — Resume Keyword Analyzer */}
             <article className="group relative flex h-full flex-col justify-between gap-6 rounded-xs border border-[#E8D5B5]/20 bg-[#131A33]/80 p-7 transition-colors hover:border-[#E8D5B5]/50">
               <CornerTicks />
               <div className="flex flex-col gap-4">
@@ -485,20 +484,20 @@ export default function Home() {
                     Resume Keyword Analyzer
                   </h3>
                   <p className="text-[15px] leading-relaxed text-[#9BA4C2]">
-                    Automated NLP document parser and fuzzy concept matcher built
-                    with Python, Streamlit, and spaCy to score resume alignment
-                    against role specifications.
+                    NLP document parser and fuzzy concept matcher built with
+                    Python, Streamlit, and spaCy to score resume alignment
+                    against job descriptions.
                   </p>
                 </div>
               </div>
 
               <footer className="flex items-center justify-between gap-4 border-t border-[#E8D5B5]/15 pt-4 font-mono text-xs tracking-wider">
                 <span className="text-[#9BA4C2]">2025 · PYTHON / STREAMLIT / SPACY</span>
-                <span className="text-[#E8D5B5]">INSPECT TOOL</span>
+                <span className="text-[#E8D5B5]">NLP PIPELINE</span>
               </footer>
             </article>
 
-            {/* PLATE 04 — Obsidian Phrase Linker (Graph Index SVG) */}
+            {/* PLATE 04 — Obsidian Phrase Linker */}
             <article className="group relative flex h-full flex-col justify-between gap-6 rounded-xs border border-[#E8D5B5]/20 bg-[#131A33]/80 p-7 transition-colors hover:border-[#E8D5B5]/50">
               <CornerTicks />
               <div className="flex flex-col gap-4">
@@ -543,15 +542,15 @@ export default function Home() {
                     Obsidian Phrase Linker
                   </h3>
                   <p className="text-[15px] leading-relaxed text-[#9BA4C2]">
-                    TypeScript vault extension automating bi-directional knowledge
-                    graph linking and custom caching across 500+ markdown notes.
+                    TypeScript vault plugin automating note relationship linking
+                    and caching across hundreds of markdown notes.
                   </p>
                 </div>
               </div>
 
               <footer className="flex items-center justify-between gap-4 border-t border-[#E8D5B5]/15 pt-4 font-mono text-xs tracking-wider">
-                <span className="text-[#9BA4C2]">2025 · TYPESCRIPT / OBSIDIAN API</span>
-                <span className="text-[#E8D5B5]">SOURCE ARCHIVE</span>
+                <span className="text-[#9BA4C2]">2025 · TYPESCRIPT / NODE.JS / OBSIDIAN API</span>
+                <span className="text-[#E8D5B5]">PLUGIN</span>
               </footer>
             </article>
           </div>
@@ -629,9 +628,9 @@ export default function Home() {
                 Lorraine Nguyen
               </h2>
               <p className="max-w-prose text-[15px] leading-relaxed text-[#9BA4C2]">
-                Computer Science &amp; Statistics student at Bryn Mawr College
-                (currently studying abroad at AIT Budapest). Exploring creative
-                tools, applied AI, and calm software interfaces.
+                CS &amp; Statistics student at Bryn Mawr College, currently
+                studying abroad at AIT Budapest. I like building things at the
+                intersection of algorithms, creative coding, and product design.
               </p>
             </div>
 
@@ -651,7 +650,7 @@ export default function Home() {
       </main>
 
       {/* Bottom Footer */}
-      <footer className="relative z-10 mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 border-t border-[#E8D5B5]/20 px-6 py-8 md:px-12 sm:flex-row">
+      <footer className="relative z-10 mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 border-t border-[#E8D5B5]/20 px-6 py-8 sm:flex-row md:px-12">
         <span className="font-mono text-xs tracking-wider text-[#9BA4C2]">
           © 2026 LORRAINE NGUYEN
         </span>

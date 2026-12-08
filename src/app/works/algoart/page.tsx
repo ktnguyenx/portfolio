@@ -86,7 +86,7 @@ export default function AlgoArtCaseStudy() {
         <section aria-labelledby="case-title" className="pt-8 pb-10">
           <div className="flex max-w-3xl flex-col gap-4">
             <span className="font-mono text-xs tracking-[0.16em] uppercase text-[#E8D5B5]">
-              PLATE 01 · FOLIO CASE STUDY
+              PLATE 01 · CASE STUDY
             </span>
 
             <h1
@@ -97,8 +97,8 @@ export default function AlgoArtCaseStudy() {
             </h1>
 
             <p className="max-w-prose font-serif text-2xl italic leading-snug text-[#9BA4C2] md:text-[30px]">
-              Co-authoring an algorithmic tartan weaving module and modernizing
-              the workspace workflow for an open creative computation platform.
+              Co-authoring an algorithmic tartan module and updating workspace
+              tooling for an open creative coding platform.
             </p>
           </div>
 
@@ -170,13 +170,11 @@ export default function AlgoArtCaseStudy() {
                 experiment with generative art through code and live parameters.
               </p>
               <p className="text-[15px] leading-relaxed text-[#9BA4C2]">
-                Our research tackled two halves of the creative loop: first,
-                co-authoring <span className="font-mono text-[#E8D5B5]">algTartan</span>,
-                a selectable algorithmic tartan weaving module built on HTML5
-                Canvas; and second, streamlining the Creator Studio&apos;s
-                fragmented workflow so users can tweak parameters, compare
-                past snapshots, and preserve their work across sessions without
-                losing state.
+                Our work focused on two areas: co-authoring{" "}
+                <code className="font-mono text-xs text-[#E8D5B5]">algTartan</code>,
+                a selectable algorithmic tartan module on HTML5 Canvas, and
+                improving how users save, revisit, and restore session states in
+                the Creator Studio.
               </p>
             </div>
           </div>
@@ -213,11 +211,11 @@ export default function AlgoArtCaseStudy() {
               <p className="text-[15px] leading-relaxed text-[#9BA4C2]">
                 Engineered 2/2 Twill and Basket weave rendering, dynamic thread
                 spacing (<code className="font-mono text-xs text-[#E8D5B5]">threadWeight + threadGap</code>),
-                memory-conscious warp/weft axis isolation, and Fisher-Yates
-                randomized thread sorting to prevent visual clumping. Used{" "}
+                warp/weft axis controls, and Fisher-Yates randomized thread
+                sorting to avoid visual clumping. Used{" "}
                 <code className="font-mono text-xs text-[#E8D5B5]">Uint8Array</code>{" "}
-                grid structures to cut memory overhead on dense weaves while
-                resolving floating-point rendering bugs.
+                grid structures to reduce memory overhead on dense weaves while
+                fixing floating-point rendering bugs.
               </p>
             </article>
 
@@ -232,13 +230,12 @@ export default function AlgoArtCaseStudy() {
                 </h3>
               </header>
               <p className="text-[15px] leading-relaxed text-[#9BA4C2]">
-                Replaced rigid per-pixel mathematical filters with pre-generated{" "}
-                <code className="font-mono text-xs text-[#E8D5B5]">O(1)</code>{" "}
-                hex lookup tables (<code className="font-mono text-xs text-[#E8D5B5]">algTartan.colorMaps</code>)
-                routed through a priority wrapper. Built a hex-to-RGB channel
-                isolator to prevent integer carry-over bleed during brightness
-                shifts, alongside a deuteranomaly colorblind-safe mode and wool
-                fuzziness canvas filters.
+                Used pre-generated O(1) hex lookup tables (
+                <code className="font-mono text-xs text-[#E8D5B5]">algTartan.colorMaps</code>)
+                routed through a color wrapper, paired with isolated RGB
+                channel math to avoid carry-over bleed during brightness
+                adjustments, plus a deuteranomaly colorblind-safe shift and
+                wool fuzziness filters.
               </p>
             </article>
           </div>
@@ -264,24 +261,23 @@ export default function AlgoArtCaseStudy() {
 
             <div className="flex max-w-prose flex-col gap-5 lg:col-span-8">
               <p className="text-[15px] leading-relaxed text-[#9BA4C2]">
-                To support iterative experimentation, I architected a modular{" "}
+                Built a modular{" "}
                 <strong className="font-medium text-[#F4EFE6]">Options</strong>{" "}
-                panel inside <code className="font-mono text-xs text-[#E8D5B5]">studio.js</code>{" "}
-                featuring visual session history cards (captured via{" "}
+                panel in <code className="font-mono text-xs text-[#E8D5B5]">studio.js</code>{" "}
+                with session snapshot cards (via{" "}
                 <code className="font-mono text-xs text-[#E8D5B5]">toDataURL</code>)
-                and one-click <strong className="font-medium text-[#F4EFE6]">Restore Params</strong>{" "}
-                state injection.
+                and one-click parameter restoration so users can compare
+                iterations cleanly.
               </p>
               <p className="text-[15px] leading-relaxed text-[#9BA4C2]">
-                Along the way, I solved two subtle state bugs: validating pixel
-                buffers with <code className="font-mono text-xs text-[#E8D5B5]">isCanvasBlank()</code>{" "}
-                so resets never spam empty thumbnails, and capturing a deep JSON
-                clone (<code className="font-mono text-xs text-[#E8D5B5]">activeDrawingParams</code>)
-                at the exact moment <code className="font-mono text-xs text-[#E8D5B5]">start()</code>{" "}
-                runs so subsequent UI tweaks never desync saved history. Silent{" "}
+                Added <code className="font-mono text-xs text-[#E8D5B5]">isCanvasBlank()</code>{" "}
+                checks so clearing an empty canvas never creates blank history
+                entries, captured a deep JSON clone (
+                <code className="font-mono text-xs text-[#E8D5B5]">activeDrawingParams</code>)
+                on <code className="font-mono text-xs text-[#E8D5B5]">start()</code>{" "}
+                so later UI changes do not overwrite saved snapshots, and wired{" "}
                 <code className="font-mono text-xs text-[#E8D5B5]">localStorage</code>{" "}
-                hooks automatically persist active parameters and algorithm
-                selections across page refreshes.
+                auto-save across reloads.
               </p>
             </div>
           </div>
@@ -300,7 +296,7 @@ export default function AlgoArtCaseStudy() {
           </Link>
 
           <Link
-            href="/#works"
+            href="/works/swavi"
             className="inline-flex items-center justify-center rounded-xs border border-[#E8D5B5]/40 bg-[#131A33]/60 px-6 py-3 font-mono text-[13px] tracking-wider text-[#E8D5B5] transition-colors hover:border-[#E8D5B5] hover:bg-[#E8D5B5]/10"
           >
             Next: PLATE 02 — Swavi →
@@ -310,7 +306,7 @@ export default function AlgoArtCaseStudy() {
 
       <footer className="relative z-10 mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 border-t border-[#E8D5B5]/20 px-6 py-8 sm:flex-row md:px-12">
         <span className="font-mono text-xs tracking-wider text-[#9BA4C2]">
-          © 2026 LORRAINE NGUYEN · CELESTIAL FIELD NOTES
+          © 2026 LORRAINE NGUYEN
         </span>
         <div className="flex items-center gap-6 font-mono text-xs tracking-wider text-[#9BA4C2]">
           <a
