@@ -1,28 +1,43 @@
 import type { Metadata } from "next";
-import { Inter, Playfair_Display } from "next/font/google";
+import { Instrument_Serif, Inter, Space_Mono } from "next/font/google";
 import "./globals.css";
-import Providers from "./providers";
-import Navbar from "../components/Navbar";
-import Footer from "../components/Footer";
 
-const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
-const playfair = Playfair_Display({ subsets: ["latin"], variable: "--font-playfair" });
+const instrumentSerif = Instrument_Serif({
+  subsets: ["latin"],
+  weight: "400",
+  style: ["normal", "italic"],
+  variable: "--font-serif",
+});
+
+const inter = Inter({
+  subsets: ["latin"],
+  variable: "--font-sans",
+});
+
+const spaceMono = Space_Mono({
+  subsets: ["latin"],
+  weight: ["400", "700"],
+  variable: "--font-mono",
+});
 
 export const metadata: Metadata = {
-  title: "Lorraine Nguyen | Portfolio",
-  description: "Software Engineering & Data Science",
+  title: "Lorraine Nguyen — Celestial Field Notes",
+  description:
+    "Computer Science & Statistics student at Bryn Mawr College exploring creative coding, generative systems, and UI/UX.",
 };
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
   return (
-    <html lang="en" suppressHydrationWarning>
-      {/* ADDED 'overflow-x-hidden' and 'min-h-screen' here */}
-      <body className={`${inter.variable} ${playfair.variable} font-sans min-h-screen overflow-x-hidden`}>
-        <Providers>
-          <Navbar/>
-          {children}
-          <Footer/>
-        </Providers>
+    <html
+      lang="en"
+      className={`${instrumentSerif.variable} ${inter.variable} ${spaceMono.variable}`}
+    >
+      <body className="bg-[#0B1021] text-[#F1EDE4] font-sans antialiased selection:bg-[#E8D5B5]/20 selection:text-[#E8D5B5]">
+        {children}
       </body>
     </html>
   );
