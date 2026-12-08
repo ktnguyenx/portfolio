@@ -86,7 +86,7 @@ export default function AlgoArtCaseStudy() {
         <section aria-labelledby="case-title" className="pt-8 pb-10">
           <div className="flex max-w-3xl flex-col gap-4">
             <span className="font-mono text-xs tracking-[0.16em] uppercase text-[#E8D5B5]">
-              PLATE 01 · CASE STUDY
+              PLATE 01 · FOLIO CASE STUDY
             </span>
 
             <h1

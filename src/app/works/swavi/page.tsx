@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import Starfield from "@/components/Starfield";
@@ -205,11 +204,9 @@ export default function SwaviCaseStudy() {
                   className="flex flex-col gap-3 rounded-xs border border-[#E8D5B5]/15 bg-[#0B1021] p-4"
                 >
                   <div className="w-full overflow-hidden rounded-xs border border-[#E8D5B5]/10 bg-[#0B1021]">
-                    <Image
+                    <img
                       src={item.src}
                       alt={item.alt}
-                      width={402}
-                      height={874}
                       className="h-auto w-full object-cover"
                     />
                   </div>
@@ -330,10 +327,10 @@ export default function SwaviCaseStudy() {
           </Link>
 
           <Link
-            href="/#works"
+            href="/works/resume-analyzer"
             className="inline-flex items-center justify-center rounded-xs border border-[#E8D5B5]/40 bg-[#131A33]/60 px-6 py-3 font-mono text-[13px] tracking-wider text-[#E8D5B5] transition-colors hover:border-[#E8D5B5] hover:bg-[#E8D5B5]/10"
           >
-            Back to All Plates →
+            Next: PLATE 03 — Resume Analyzer →
           </Link>
         </section>
       </main>
