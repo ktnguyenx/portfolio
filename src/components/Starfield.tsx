@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo } from "react";
+import { useEffect, useState } from "react";
 
 interface Star {
   id: number;
@@ -11,49 +11,73 @@ interface Star {
   isFourPoint: boolean;
 }
 
-// Deterministic PRNG so server & client render identical coordinates
-function mulberry32(seed: number) {
-  return function () {
-    let t = (seed += 0x6d2b79f5);
-    t = Math.imul(t ^ (t >>> 15), t | 1);
-    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-  };
+function generateRandomStars(): Star[] {
+  const cols = 15;
+  const rows = 18;
+  const generated: Star[] = [];
+  let id = 0;
+
+  for (let r = 0; r < rows; r++) {
+    const t = r / (rows - 1);
+    const yBandStart = Math.pow(t, 1.1) * 94.5;
+    const yBandSpan = (100 / rows) * (0.72 + Math.random() * 0.6);
+
+    // Balanced density with a mild rise toward lower bands
+    const baseDensity = 0.34 + t * 0.14;
+
+    for (let c = 0; c < cols; c++) {
+      const inOuterMargin = c < 2 || c >= cols - 2;
+      const densityFactor = inOuterMargin
+        ? Math.min(0.68, baseDensity + 0.1)
+        : baseDensity;
+
+      if (Math.random() > densityFactor) continue;
+
+      const jitterX = (Math.random() - 0.5) * 1.35;
+      const jitterY = Math.random();
+      const x = Math.min(
+        98.5,
+        Math.max(1.5, ((c + 0.5 + jitterX) / cols) * 100)
+      );
+      const y = Math.min(
+        98.5,
+        Math.max(1.5, yBandStart + jitterY * yBandSpan)
+      );
+
+      // Keep the central column mostly open while letting a few stars drift through
+      const inCenterColumn = y > 22 && y < 88 && x > 18 && x < 82;
+      if (inCenterColumn && Math.random() > 0.14) continue;
+
+      // Subtle increase in four-point stars toward the bottom without overdoing it
+      const fourPointChance = y > 68 ? 0.18 : 0.12;
+      const isFourPoint = Math.random() < fourPointChance;
+
+      const bottomFactor = y > 72 ? 1.06 : 0.95;
+      const baseOpacity = isFourPoint
+        ? 0.24 + Math.random() * 0.26
+        : 0.18 + Math.random() * 0.32;
+
+      generated.push({
+        id: id++,
+        x: Number(x.toFixed(2)),
+        y: Number(y.toFixed(2)),
+        size: isFourPoint
+          ? 7.5 + Math.random() * 4.2
+          : 1.0 + Math.random() * 1.35,
+        opacity: Number(Math.min(0.72, baseOpacity * bottomFactor).toFixed(2)),
+        isFourPoint,
+      });
+    }
+  }
+
+  return generated;
 }
 
 export default function Starfield() {
-  const stars = useMemo<Star[]>(() => {
-    const rand = mulberry32(2028);
-    const cols = 12;
-    const rows = 14;
-    const generated: Star[] = [];
-    let id = 0;
+  const [stars, setStars] = useState<Star[]>([]);
 
-    for (let r = 0; r < rows; r++) {
-      for (let c = 0; c < cols; c++) {
-        // Only populate ~32% of cells to keep the sky airy
-        if (rand() > 0.32) continue;
-
-        // Jitter inside each cell so stars never share a straight line
-        const x = ((c + 0.15 + rand() * 0.7) / cols) * 100;
-        const y = ((r + 0.15 + rand() * 0.7) / rows) * 100;
-
-        // Exclusion zone: keep the center Plate grid gutters completely clean
-        const inPlateGrid = y > 28 && y < 88 && x > 14 && x < 86;
-        if (inPlateGrid) continue;
-
-        const isFourPoint = rand() > 0.84;
-        generated.push({
-          id: id++,
-          x: Number(x.toFixed(2)),
-          y: Number(y.toFixed(2)),
-          size: isFourPoint ? 9 + rand() * 5 : 1.2 + rand() * 1.4,
-          opacity: isFourPoint ? 0.35 + rand() * 0.35 : 0.2 + rand() * 0.35,
-          isFourPoint,
-        });
-      }
-    }
-    return generated;
+  useEffect(() => {
+    setStars(generateRandomStars());
   }, []);
 
   return (
@@ -79,7 +103,7 @@ export default function Starfield() {
             <path
               d="M8 0.5C8.3 5.2 10.8 7.7 15.5 8C10.8 8.3 8.3 10.8 8 15.5C7.7 10.8 5.2 8.3 0.5 8C5.2 7.7 7.7 5.2 8 0.5Z"
               stroke="#E8D5B5"
-              strokeWidth="0.9"
+              strokeWidth="0.85"
             />
           </svg>
         ) : (
