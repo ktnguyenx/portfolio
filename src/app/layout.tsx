@@ -21,7 +21,7 @@ const spaceMono = Space_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Lorraine Nguyen — Celestial Field Notes",
+  title: "Lorraine Nguyen",
   description:
     "Computer Science & Statistics student at Bryn Mawr College exploring creative coding, generative systems, and UI/UX.",
 };

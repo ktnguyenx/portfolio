@@ -110,16 +110,13 @@ export default function Home() {
       </header>
 
       <main className="relative z-10 mx-auto max-w-6xl px-6 md:px-12">
+
         {/* Hero Section */}
         <section
           aria-labelledby="hero-title"
           className="grid grid-cols-1 items-center gap-10 pt-10 pb-24 lg:grid-cols-12"
         >
           <div className="flex flex-col items-start gap-6 lg:col-span-7">
-            <span className="font-mono text-xs tracking-[0.16em] uppercase text-[#E8D5B5]">
-              FOLIO I · CELESTIAL FIELD NOTES
-            </span>
-
             <h1
               id="hero-title"
               className="font-serif text-5xl leading-[1.05] tracking-tight text-[#F4EFE6] md:text-[72px]"
@@ -656,7 +653,7 @@ export default function Home() {
       {/* Bottom Footer */}
       <footer className="relative z-10 mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 border-t border-[#E8D5B5]/20 px-6 py-8 md:px-12 sm:flex-row">
         <span className="font-mono text-xs tracking-wider text-[#9BA4C2]">
-          © 2026 LORRAINE NGUYEN · CELESTIAL FIELD NOTES
+          © 2026 LORRAINE NGUYEN
         </span>
         <div className="flex items-center gap-6 font-mono text-xs tracking-wider text-[#9BA4C2]">
           <a
