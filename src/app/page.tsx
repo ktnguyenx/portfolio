@@ -125,7 +125,7 @@ export default function Home() {
 
             <p className="max-w-prose font-serif text-2xl italic leading-snug text-[#9BA4C2] md:text-[30px]">
               Creative programming, generative systems, and thoughtful interfaces
-              charted with quiet precision.
+              charted with precision.
             </p>
 
             <p className="max-w-prose text-[15px] leading-relaxed text-[#9BA4C2]">
@@ -441,7 +441,10 @@ export default function Home() {
             </Link>
 
             {/* PLATE 03 — Resume Keyword Analyzer */}
-            <article className="group relative flex h-full flex-col justify-between gap-6 rounded-xs border border-[#E8D5B5]/20 bg-[#131A33]/80 p-7 transition-colors hover:border-[#E8D5B5]/50">
+            <Link
+              href="/works/resume-analyzer"
+              className="group relative flex h-full flex-col justify-between gap-6 rounded-xs border border-[#E8D5B5]/20 bg-[#131A33]/80 p-7 transition-colors hover:border-[#E8D5B5]/50"
+            >
               <CornerTicks />
               <div className="flex flex-col gap-4">
                 <header className="flex items-center justify-between gap-4">
@@ -493,9 +496,9 @@ export default function Home() {
 
               <footer className="flex items-center justify-between gap-4 border-t border-[#E8D5B5]/15 pt-4 font-mono text-xs tracking-wider">
                 <span className="text-[#9BA4C2]">2025 · PYTHON / STREAMLIT / SPACY</span>
-                <span className="text-[#E8D5B5]">NLP PIPELINE</span>
+                <span className="text-[#E8D5B5]">CASE STUDY →</span>
               </footer>
-            </article>
+            </Link>
 
             {/* PLATE 04 — Obsidian Phrase Linker */}
             <article className="group relative flex h-full flex-col justify-between gap-6 rounded-xs border border-[#E8D5B5]/20 bg-[#131A33]/80 p-7 transition-colors hover:border-[#E8D5B5]/50">
