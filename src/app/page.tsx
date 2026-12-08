@@ -12,7 +12,7 @@ const FIELD_NOTES = [
   },
   {
     label: "SUMMER 2026",
-    title: "AlgoArt Creator Studio — Student Researcher (w/ Prof. Michael Wehar)",
+    title: "AlgoArt Creator Studio — Researcher & algTartan Co-Author (w/ Prof. Michael Wehar)",
     tag: "BRYN MAWR",
   },
   {
@@ -125,13 +125,11 @@ export default function Home() {
 
             <p className="max-w-prose font-serif text-2xl italic leading-snug text-[#9BA4C2] md:text-[30px]">
               Creative programming, generative systems, and thoughtful interfaces
-              charted with quiet precision.
+              charted with precision.
             </p>
 
             <p className="max-w-prose text-[15px] leading-relaxed text-[#9BA4C2]">
-              CS &amp; Statistics student at Bryn Mawr College, currently studying
-              abroad at AIT Budapest. I build interactive web tools, generative
-              graphics, and data-driven apps.
+              CS &amp; Statistics student at Bryn Mawr College, currently studying abroad at AIT Budapest. I like building things at the intersection of algorithms, creative coding, and product design.
             </p>
 
             <div className="flex flex-wrap items-center gap-4 pt-2">
@@ -631,9 +629,7 @@ export default function Home() {
                 Lorraine Nguyen
               </h2>
               <p className="max-w-prose text-[15px] leading-relaxed text-[#9BA4C2]">
-                CS &amp; Statistics student at Bryn Mawr College, currently
-                studying abroad at AIT Budapest. I like building things at the
-                intersection of algorithms, creative coding, and product design.
+                CS &amp; Statistics student at Bryn Mawr College, currently studying abroad at AIT Budapest. I like working at the intersection of algorithms, creative coding, and product design, turning technical ideas into expressive, usable tools.
               </p>
             </div>
 
