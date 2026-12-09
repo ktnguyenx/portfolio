@@ -139,7 +139,7 @@ export default function ResumeAnalyzerPlatePage() {
             </div>
             <div className="flex flex-col gap-1 py-4 lg:px-6">
               <span className="font-mono text-xs tracking-wider uppercase text-[#9BA4C2]">ROLE</span>
-              <span className="font-mono text-sm text-[#F4EFE6]">Creator &amp; Engineer</span>
+              <span className="font-mono text-sm text-[#F4EFE6]">Creator &amp; Developer</span>
             </div>
             <div className="flex flex-col gap-1 py-4 lg:px-6">
               <span className="font-mono text-xs tracking-wider uppercase text-[#9BA4C2]">METHODOLOGY</span>

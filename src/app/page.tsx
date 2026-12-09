@@ -499,61 +499,54 @@ export default function Home() {
             </Link>
 
             {/* PLATE 04 — Obsidian Phrase Linker */}
-            <article className="group relative flex h-full flex-col justify-between gap-6 rounded-xs border border-[#E8D5B5]/20 bg-[#131A33]/80 p-7 transition-colors hover:border-[#E8D5B5]/50">
-              <CornerTicks />
-              <div className="flex flex-col gap-4">
+            <Link
+            href="/works/obsidian-plugin"
+            className="group relative flex h-full flex-col justify-between gap-6 rounded-xs border border-[#E8D5B5]/20 bg-[#131A33]/80 p-7 transition-colors hover:border-[#E8D5B5]/50"
+            >
+            <CornerTicks />
+            <div className="flex flex-col gap-4">
                 <header className="flex items-center justify-between gap-4">
-                  <span className="font-mono text-xs tracking-wider uppercase text-[#E8D5B5]">
-                    PLATE 04 — Obsidian Phrase Linker
-                  </span>
-                  <ArrowUpRight className="h-4 w-4 text-[#E8D5B5]/60 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[#E8D5B5]" />
+                    <span className="font-mono text-xs tracking-wider uppercase text-[#E8D5B5]">
+                        PLATE 04 — Obsidian Phrase Linker
+                    </span>
+                <ArrowUpRight className="h-4 w-4 text-[#E8D5B5]/60 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[#E8D5B5]" />
                 </header>
 
                 <div className="relative flex h-44 w-full items-center justify-center overflow-hidden rounded-xs border border-[#E8D5B5]/15 bg-[#0B1021] p-5">
-                  <svg
+                <svg
                     viewBox="0 0 360 140"
                     className="h-full w-full text-[#E8D5B5]/55"
                     aria-hidden="true"
-                  >
-                    <line x1="90" y1="38" x2="176" y2="64" stroke="currentColor" strokeWidth="0.7" />
-                    <line x1="176" y1="64" x2="262" y2="34" stroke="currentColor" strokeWidth="0.7" />
-                    <line x1="176" y1="64" x2="236" y2="100" stroke="currentColor" strokeWidth="0.7" />
-                    <line
-                      x1="90"
-                      y1="38"
-                      x2="120"
-                      y2="96"
-                      stroke="currentColor"
-                      strokeWidth="0.7"
-                      strokeDasharray="2 3"
-                    />
-                    <circle cx="90" cy="38" r="5" fill="none" stroke="currentColor" strokeWidth="1" />
-                    <circle cx="176" cy="64" r="7" fill="currentColor" />
-                    <circle cx="262" cy="34" r="4" fill="none" stroke="currentColor" strokeWidth="1" />
-                    <circle cx="236" cy="100" r="4" fill="none" stroke="currentColor" strokeWidth="1" />
-                    <circle cx="120" cy="96" r="3" fill="currentColor" />
-                  </svg>
-                  <span className="absolute bottom-2 left-3 font-mono text-[10px] tracking-wider text-[#9BA4C2]">
-                    FIG. 4.1 · GRAPH INDEX
-                  </span>
+                >
+                    <circle cx="96" cy="46" r="6" fill="none" stroke="currentColor" strokeWidth="0.9" />
+                    <circle cx="180" cy="88" r="8" fill="currentColor" fillOpacity="0.35" stroke="currentColor" strokeWidth="0.9" />
+                    <circle cx="268" cy="48" r="6" fill="none" stroke="currentColor" strokeWidth="0.9" />
+                    <circle cx="252" cy="108" r="5" fill="none" stroke="currentColor" strokeWidth="0.9" />
+                    <line x1="102" y1="49" x2="172" y2="84" stroke="currentColor" strokeWidth="0.8" />
+                    <line x1="188" y1="84" x2="262" y2="51" stroke="currentColor" strokeWidth="0.8" />
+                    <line x1="187" y1="92" x2="247" y2="106" stroke="currentColor" strokeWidth="0.8" strokeDasharray="2 3" />
+                </svg>
+                    <span className="absolute bottom-2 left-3 font-mono text-[10px] tracking-wider text-[#9BA4C2]">
+                        FIG. 4.1 · VAULT GRAPH
+                    </span>
                 </div>
 
                 <div className="flex flex-col gap-2 pt-1">
-                  <h3 className="font-serif text-2xl text-[#F4EFE6] transition-colors group-hover:text-[#E8D5B5]">
-                    Obsidian Phrase Linker
-                  </h3>
-                  <p className="text-[15px] leading-relaxed text-[#9BA4C2]">
-                    TypeScript vault plugin automating note relationship linking
-                    and caching across hundreds of markdown notes.
-                  </p>
+                    <h3 className="font-serif text-2xl text-[#F4EFE6] transition-colors group-hover:text-[#E8D5B5]">
+                        Obsidian Phrase Linker
+                    </h3>
+                    <p className="text-[15px] leading-relaxed text-[#9BA4C2]">
+                        Local-first Obsidian plugin automating phrase indexing and
+                        bi-directional [[wikilink]] discovery across Markdown vaults.
+                    </p>
                 </div>
-              </div>
+            </div>
 
-              <footer className="flex items-center justify-between gap-4 border-t border-[#E8D5B5]/15 pt-4 font-mono text-xs tracking-wider">
-                <span className="text-[#9BA4C2]">2025 · TYPESCRIPT / NODE.JS / OBSIDIAN API</span>
-                <span className="text-[#E8D5B5]">PLUGIN</span>
-              </footer>
-            </article>
+                <footer className="flex items-center justify-between gap-4 border-t border-[#E8D5B5]/15 pt-4 font-mono text-xs tracking-wider">
+                    <span className="text-[#9BA4C2]">TYPESCRIPT · OBSIDIAN API</span>
+                    <span className="text-[#E8D5B5]">CASE STUDY →</span>
+                </footer>
+            </Link>
           </div>
         </section>
 
