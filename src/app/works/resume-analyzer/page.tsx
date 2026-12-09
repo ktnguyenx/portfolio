@@ -135,7 +135,7 @@ export default function ResumeAnalyzerPlatePage() {
           <div className="mt-10 grid grid-cols-2 divide-y border-y border-[#E8D5B5]/20 divide-[#E8D5B5]/20 lg:grid-cols-4 lg:divide-x lg:divide-y-0">
             <div className="flex flex-col gap-1 py-4 lg:pr-6">
               <span className="font-mono text-xs tracking-wider uppercase text-[#9BA4C2]">TIMELINE</span>
-              <span className="font-mono text-sm tabular-nums text-[#F4EFE6]">2024</span>
+              <span className="font-mono text-sm tabular-nums text-[#F4EFE6]">2025</span>
             </div>
             <div className="flex flex-col gap-1 py-4 lg:px-6">
               <span className="font-mono text-xs tracking-wider uppercase text-[#9BA4C2]">ROLE</span>
