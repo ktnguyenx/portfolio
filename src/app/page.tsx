@@ -67,45 +67,31 @@ export default function Home() {
 
       {/* Minimal Transparent Top Navbar */}
       <header className="relative z-20 mx-auto max-w-6xl px-6 pt-8 pb-6 md:px-12">
-        <nav aria-label="Primary Navigation" className="flex items-center justify-between">
-          <a
-            href="#"
-            className="inline-flex items-center gap-2 text-[#F4EFE6] transition-colors hover:text-[#E8D5B5]"
-          >
-            <span className="font-serif text-2xl tracking-tight">lorraine</span>
-            <span className="text-sm text-[#E8D5B5]" aria-hidden="true">
-              ✦
-            </span>
-          </a>
+        <nav
+            aria-label="Primary"
+            className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between"
+            >
+                <Link
+                    href="/"
+                    className="inline-flex shrink-0 items-center gap-2 text-[#F4EFE6] transition-colors hover:text-[#E8D5B5]"
+                >
+                    <span className="font-serif text-2xl tracking-tight">lorraine</span>
+                    <span className="text-sm text-[#E8D5B5]" aria-hidden="true">✦</span>
+                </Link>
 
-          <div className="flex items-center gap-6 text-[13px] md:gap-8">
-            <a
-              href="#works"
-              className="text-[#9BA4C2] transition-colors hover:text-[#F4EFE6]"
-            >
-              Works
-            </a>
-            <a
-              href="#field-notes"
-              className="text-[#9BA4C2] transition-colors hover:text-[#F4EFE6]"
-            >
-              Field Notes
-            </a>
-            <a
-              href="#about"
-              className="text-[#9BA4C2] transition-colors hover:text-[#F4EFE6]"
-            >
-              About
-            </a>
-            <a
-              href="/Resume_Lorraine%20Nguyen.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-[#E8D5B5] transition-colors hover:text-[#F4EFE6]"
-            >
-              Resume
-            </a>
-          </div>
+                <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-[13px] text-[#9BA4C2] sm:gap-7">
+                    <a href="#works" className="transition-colors hover:text-[#E8D5B5]">Works</a>
+                    <a href="#field-notes" className="transition-colors hover:text-[#E8D5B5]">Field Notes</a>
+                    <a href="#about" className="transition-colors hover:text-[#E8D5B5]">About</a>
+                    <a
+                    href="/Resume_Lorraine%20Nguyen.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-[#E8D5B5] transition-colors hover:text-[#F4EFE6]"
+                    >
+                    Resume
+                    </a>
+                </div>
         </nav>
       </header>
 
@@ -331,7 +317,7 @@ export default function Home() {
                   <ArrowUpRight className="h-4 w-4 text-[#E8D5B5]/60 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[#E8D5B5]" />
                 </header>
 
-                <div className="relative flex h-44 w-full items-center justify-center overflow-hidden rounded-xs border border-[#E8D5B5]/15 bg-[#0B1021] p-5">
+                <div className="relative flex h-44 w-full items-center justify-center overflow-hidden rounded-xs border border-[#E8D5B5]/15 bg-[#0B1021] p-5 pb-7">
                   <svg viewBox="0 0 360 140" className="h-full w-full" aria-hidden="true">
                     {/* Notched Concert Ticket Stub (#SZIGET2026) */}
                     <path
@@ -415,8 +401,8 @@ export default function Home() {
                     <line x1="272" y1="94" x2="312" y2="94" stroke="#E8D5B5" strokeOpacity="0.4" strokeWidth="0.7" />
                     <line x1="272" y1="102" x2="298" y2="102" stroke="#E8D5B5" strokeOpacity="0.3" strokeWidth="0.7" />
                   </svg>
-                  <span className="absolute bottom-2 left-3 rounded-xs border border-[#E8D5B5]/15 bg-[#0B1021]/85 px-2 py-0.5 font-mono text-[10px] tracking-wider text-[#9BA4C2]">
-                    FIG. 2.1 // CONCERT PASSPORT &amp; FIT FEED
+                  <span className="absolute bottom-2 left-3 font-mono text-[10px] tracking-wider text-[#9BA4C2]">
+                    FIG. 2.1 · CONCERT PASSPORT
                   </span>
                 </div>
 

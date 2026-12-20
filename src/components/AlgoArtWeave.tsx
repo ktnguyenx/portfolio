@@ -100,7 +100,7 @@ export default function AlgoArtWeave() {
   };
 
   return (
-    <div className="relative flex items-center justify-between gap-4 border border-[#E8D5B5]/15 bg-[#0B1021] p-4">
+    <div className="relative flex h-44 items-center justify-between gap-4 rounded-xs border border-[#E8D5B5]/15 bg-[#0B1021] p-4 pb-8">
       <div className="flex-1 overflow-hidden border border-[#E8D5B5]/20">
         <canvas
           ref={canvasRef}
@@ -135,7 +135,7 @@ export default function AlgoArtWeave() {
       </button>
 
       <span className="absolute bottom-1.5 left-4 font-mono text-[10px] tracking-wider text-[#94A3B8]">
-        FIG 1.1 // INTERACTIVE WEAVE WHEEL ({preset.label})
+        FIG 1.1 · WEAVE WHEEL ({preset.label})
       </span>
     </div>
   );
