@@ -110,8 +110,7 @@ export default function Home() {
             </h1>
 
             <p className="max-w-prose font-serif text-2xl italic leading-snug text-[#9BA4C2] md:text-[30px]">
-              Creative programming, generative systems, and thoughtful interfaces
-              charted with precision.
+              Creative programming, generative systems, and thoughtful interfaces. 
             </p>
 
             <p className="max-w-prose text-[15px] leading-relaxed text-[#9BA4C2]">
@@ -253,7 +252,7 @@ export default function Home() {
               </h2>
             </div>
             <p className="max-w-sm text-[13px] leading-relaxed text-[#9BA4C2]">
-              Four projects built across generative graphics, social product
+              Projects built across generative graphics, social product
               design, NLP pipelines, and personal knowledge archives.
             </p>
           </div>
@@ -310,14 +309,19 @@ export default function Home() {
             >
               <CornerTicks />
               <div className="flex flex-col gap-4">
-                <header className="flex items-center justify-between gap-4">
-                  <span className="font-mono text-xs tracking-wider uppercase text-[#E8D5B5]">
-                    PLATE 02 — Swavi
-                  </span>
-                  <ArrowUpRight className="h-4 w-4 text-[#E8D5B5]/60 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[#E8D5B5]" />
-                </header>
+                    <header className="flex items-center justify-between gap-4">
+                    <div className="flex flex-wrap items-center gap-2">
+                        <span className="font-mono text-xs tracking-wider uppercase text-[#E8D5B5]">
+                        PLATE 02 — Swavi
+                        </span>
+                        <span className="rounded-xs border border-[#E8D5B5]/30 bg-[#E8D5B5]/10 px-1.5 py-0.5 font-mono text-[10px] tracking-wider uppercase text-[#E8D5B5]/85">
+                        MVP / IN PROGRESS
+                        </span>
+                    </div>
+                    <ArrowUpRight className="h-4 w-4 text-[#E8D5B5]/60 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[#E8D5B5]" />
+                    </header>
 
-                <div className="relative flex h-44 w-full items-center justify-center overflow-hidden rounded-xs border border-[#E8D5B5]/15 bg-[#0B1021] p-5 pb-7">
+               <div className="relative flex h-44 w-full items-center justify-center overflow-hidden rounded-xs border border-[#E8D5B5]/15 bg-[#0B1021] p-5 pb-7">
                   <svg viewBox="0 0 360 140" className="h-full w-full" aria-hidden="true">
                     {/* Notched Concert Ticket Stub (#SZIGET2026) */}
                     <path
@@ -532,6 +536,80 @@ export default function Home() {
                     <span className="text-[#9BA4C2]">TYPESCRIPT · OBSIDIAN API</span>
                     <span className="text-[#E8D5B5]">CASE STUDY →</span>
                 </footer>
+            </Link>
+
+            {/* PLATE 05 — FitWay (Polyvore FITB) */}
+            <Link
+            href="/works/fitway"
+            className="group relative flex h-full flex-col justify-between gap-6 rounded-xs border border-[#E8D5B5]/20 bg-[#131A33]/80 p-7 transition-colors hover:border-[#E8D5B5]/50 md:col-span-2"
+            >
+            <CornerTicks />
+            <div className="flex flex-col gap-4">
+                <header className="flex items-center justify-between gap-4">
+                <span className="font-mono text-xs tracking-wider uppercase text-[#E8D5B5]">
+                    PLATE 05 — FitWay (Polyvore FITB)
+                </span>
+                <ArrowUpRight className="h-4 w-4 text-[#E8D5B5]/60 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[#E8D5B5]" />
+                </header>
+
+                <div className="grid grid-cols-1 items-center gap-6 lg:grid-cols-12">
+                <div className="relative flex h-48 w-full items-center justify-center overflow-hidden rounded-xs border border-[#E8D5B5]/15 bg-[#0B1021] p-4 pb-7 lg:col-span-7">
+                    <svg viewBox="0 0 420 140" className="h-full w-full" aria-hidden="true">
+                    <line x1="36" y1="108" x2="388" y2="108" stroke="#E8D5B5" strokeOpacity="0.35" strokeWidth="0.8" />
+                    <line x1="36" y1="78" x2="388" y2="78" stroke="#E8D5B5" strokeOpacity="0.35" strokeWidth="0.8" strokeDasharray="3 4" />
+                    <text x="38" y="72" fill="#9BA4C2" fontFamily="var(--font-mono), monospace" fontSize="8">
+                        25.00% RANDOM
+                    </text>
+
+                    <rect x="64" y="78" width="44" height="30" fill="#131A33" stroke="#E8D5B5" strokeOpacity="0.4" strokeWidth="0.8" />
+                    <text x="86" y="122" textAnchor="middle" fill="#9BA4C2" fontFamily="var(--font-mono), monospace" fontSize="8">
+                        RANDOM
+                    </text>
+
+                    <rect x="148" y="76" width="44" height="32" fill="#131A33" stroke="#E8D5B5" strokeOpacity="0.5" strokeWidth="0.8" />
+                    <text x="170" y="122" textAnchor="middle" fill="#9BA4C2" fontFamily="var(--font-mono), monospace" fontSize="8">
+                        RN18 RAW
+                    </text>
+
+                    <rect x="232" y="52" width="44" height="56" fill="#282F49" fillOpacity="0.8" stroke="#E8D5B5" strokeOpacity="0.7" strokeWidth="0.9" />
+                    <text x="254" y="45" textAnchor="middle" fill="#E8D5B5" fontFamily="var(--font-mono), monospace" fontSize="8.5">
+                        43.39%
+                    </text>
+                    <text x="254" y="122" textAnchor="middle" fill="#9BA4C2" fontFamily="var(--font-mono), monospace" fontSize="8">
+                        RN18 STD
+                    </text>
+
+                    <rect x="316" y="28" width="44" height="80" fill="#E8D5B5" fillOpacity="0.18" stroke="#E8D5B5" strokeOpacity="0.95" strokeWidth="1" />
+                    <text x="338" y="21" textAnchor="middle" fill="#E8D5B5" fontFamily="var(--font-mono), monospace" fontSize="9">
+                        57.28%
+                    </text>
+                    <text x="338" y="122" textAnchor="middle" fill="#E8D5B5" fontFamily="var(--font-mono), monospace" fontSize="8">
+                        CLIP ViT-B/32
+                    </text>
+                    </svg>
+                    <span className="absolute bottom-2 left-3 font-mono text-[10px] tracking-wider text-[#9BA4C2]">
+                    FIG. 5.1 · POLYVORE FITB BENCHMARK
+                    </span>
+                </div>
+
+                <div className="flex flex-col gap-2 lg:col-span-5">
+                    <h3 className="font-serif text-2xl text-[#F4EFE6] transition-colors group-hover:text-[#E8D5B5]">
+                    FitWay: Visual Outfit Compatibility
+                    </h3>
+                    <p className="text-[15px] leading-relaxed text-[#9BA4C2]">
+                    Benchmarked frozen ResNet-18 and CLIP ViT-B/32 embeddings with a
+                    shared MLP on the Polyvore Fill-in-the-Blank benchmark (57.28% test
+                    accuracy across 15,145 questions), pairing train-only standardization
+                    with leakage and error analysis.
+                    </p>
+                </div>
+                </div>
+            </div>
+
+            <footer className="flex items-center justify-between gap-4 border-t border-[#E8D5B5]/15 pt-4 font-mono text-xs tracking-wider">
+                <span className="text-[#9BA4C2]">2026 · PYTORCH / CLIP / EVAL</span>
+                <span className="text-[#E8D5B5]">CASE STUDY →</span>
+            </footer>
             </Link>
           </div>
         </section>

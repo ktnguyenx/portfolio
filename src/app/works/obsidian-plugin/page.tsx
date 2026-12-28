@@ -529,10 +529,10 @@ export default function ObsidianPluginPage() {
           </Link>
 
           <Link
-            href="/#works"
+            href="/works/fitway"
             className="inline-flex items-center justify-center rounded-xs border border-[#E8D5B5]/40 bg-[#131A33]/60 px-6 py-3 font-mono text-xs tracking-wider text-[#E8D5B5] transition-colors hover:border-[#E8D5B5] hover:bg-[#E8D5B5]/10"
           >
-            Back to All Plates →
+            Next: PLATE 05 — FitWay →
           </Link>
         </section>
       </main>
