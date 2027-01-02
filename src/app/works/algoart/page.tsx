@@ -1,14 +1,7 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import Starfield from "@/components/Starfield";
 import AlgoArtStudioFocus from "@/components/AlgoArtStudioFocus";
-
-export const metadata: Metadata = {
-  title: "PLATE 01 — AlgoArt Creator Studio | Lorraine Nguyen",
-  description:
-    "Summer research at Bryn Mawr College with Prof. Michael Wehar: co-authoring the algTartan generative weaving module and modernizing AlgoArt's Creator Studio.",
-};
 
 function CornerTicks() {
   return (
@@ -40,7 +33,7 @@ export default function AlgoArtCaseStudy() {
     <div className="relative min-h-screen overflow-x-clip bg-[#0B1021] text-[#F4EFE6] selection:bg-[#E8D5B5] selection:text-[#0B1021]">
       <Starfield />
 
-      {/* Subtle Astronomical Meridian Hairlines */}
+      {/* Subtle astronomical meridian hairlines */}
       <div
         aria-hidden="true"
         className="pointer-events-none fixed inset-0 mx-auto max-w-6xl px-6 opacity-20 md:px-12"
@@ -64,9 +57,9 @@ export default function AlgoArtCaseStudy() {
           <div className="flex items-center gap-6 md:gap-8">
             <Link
               href="/#works"
-              className="inline-flex items-center gap-1.5 font-mono text-xs tracking-wider text-[#9BA4C2] transition-colors hover:text-[#E8D5B5]"
+              className="inline-flex items-center gap-1.5 font-mono text-xs tracking-wider uppercase text-[#9BA4C2] transition-colors hover:text-[#E8D5B5]"
             >
-              <ArrowLeft className="h-3.5 w-3.5" />
+              <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
               <span>ALL PLATES</span>
             </Link>
             <a
@@ -97,8 +90,8 @@ export default function AlgoArtCaseStudy() {
             </h1>
 
             <p className="max-w-prose font-serif text-2xl italic leading-snug text-[#9BA4C2] md:text-[30px]">
-              Co-authoring an algorithmic tartan module and updating workspace
-              tooling for an open creative coding platform.
+              Generative tartan weaving module (algTartan) and modular web
+              studio co-authored for exploring algorithmic textile patterns.
             </p>
           </div>
 
@@ -108,7 +101,7 @@ export default function AlgoArtCaseStudy() {
               <span className="font-mono text-xs tracking-wider uppercase text-[#9BA4C2]">
                 TIMELINE
               </span>
-              <span className="font-mono text-[13px] text-[#F4EFE6] tabular-nums">
+              <span className="font-mono text-sm tabular-nums text-[#F4EFE6]">
                 May – Aug 2026
               </span>
             </div>
@@ -116,31 +109,31 @@ export default function AlgoArtCaseStudy() {
               <span className="font-mono text-xs tracking-wider uppercase text-[#9BA4C2]">
                 ROLE
               </span>
-              <span className="font-mono text-[13px] text-[#F4EFE6]">
+              <span className="font-mono text-sm text-[#F4EFE6]">
                 Student Researcher
               </span>
             </div>
             <div className="flex flex-col gap-1 py-4 lg:px-6">
               <span className="font-mono text-xs tracking-wider uppercase text-[#9BA4C2]">
-                FACULTY MENTOR
+                COLLABORATION
               </span>
-              <span className="font-mono text-[13px] text-[#F4EFE6]">
-                Prof. Michael Wehar (Bryn Mawr)
+              <span className="font-mono text-sm text-[#F4EFE6]">
+                Bryn Mawr · Prof. Michael Wehar
               </span>
             </div>
             <div className="flex flex-col gap-1 py-4 lg:pl-6">
               <span className="font-mono text-xs tracking-wider uppercase text-[#9BA4C2]">
                 INSTRUMENTS
               </span>
-              <span className="font-mono text-[13px] text-[#E8D5B5]">
+              <span className="font-mono text-sm text-[#E8D5B5]">
                 JavaScript · HTML5 Canvas · jQuery
               </span>
             </div>
           </div>
         </section>
 
-        {/* Full-Width Interactive Weave Studio */}
-        <section aria-labelledby="plate-focus-heading" className="pb-24">
+        {/* Celestial Plate Focus: Real Interactive HTML5 Canvas Studio */}
+        <section aria-label="Interactive Weave Studio" className="pb-24">
           <AlgoArtStudioFocus />
         </section>
 
@@ -149,32 +142,30 @@ export default function AlgoArtCaseStudy() {
           aria-labelledby="premise-heading"
           className="border-t border-[#E8D5B5]/20 pt-10 pb-24"
         >
-          <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
+          <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
             <div className="flex flex-col gap-1 lg:col-span-4">
               <span className="font-mono text-xs tracking-[0.16em] uppercase text-[#E8D5B5]">
                 01 · PREMISE
               </span>
-              <h2
-                id="premise-heading"
-                className="font-serif text-4xl text-[#F4EFE6]"
-              >
-                Unifying Code &amp; Craft
+              <h2 id="premise-heading" className="font-serif text-4xl text-[#F4EFE6]">
+                Tactile Pattern Math
               </h2>
             </div>
 
-            <div className="flex max-w-prose flex-col gap-5 lg:col-span-8">
+            <div className="flex max-w-prose flex-col gap-6 lg:col-span-8">
               <p className="text-lg leading-relaxed text-[#F4EFE6]">
-                During Bryn Mawr College&apos;s Summer Science Research program
-                with Prof. Michael Wehar, I worked on AlgoArt&apos;s Creator
-                Studio—an educational web platform where students and artists
-                experiment with generative art through code and live parameters.
+                Developed during summer science research with Prof. Michael
+                Wehar at Bryn Mawr College, <code className="font-mono text-base text-[#E8D5B5]">algTartan</code>{" "}
+                translates traditional Scottish Sett notation and over-under
+                weave state machines into a progressive HTML5 Canvas module
+                inside AlgoArt Creator Studio.
               </p>
               <p className="text-[15px] leading-relaxed text-[#9BA4C2]">
-                Our work focused on two areas: co-authoring{" "}
-                <code className="font-mono text-xs text-[#E8D5B5]">algTartan</code>,
-                a selectable algorithmic tartan module on HTML5 Canvas, and
-                improving how users save, revisit, and restore session states in
-                the Creator Studio.
+                Alongside the tartan generator, I engineered modular studio
+                controls—adding dynamic thread spacing, axis isolation, and
+                persistent session workflows—so students and creators can
+                iterate on algorithmic artworks without losing state or hitting
+                browser rendering bottlenecks.
               </p>
             </div>
           </div>
@@ -189,10 +180,7 @@ export default function AlgoArtCaseStudy() {
             <span className="font-mono text-xs tracking-[0.16em] uppercase text-[#E8D5B5]">
               02 · SYSTEM ARCHITECTURE
             </span>
-            <h2
-              id="architecture-heading"
-              className="font-serif text-4xl text-[#F4EFE6]"
-            >
+            <h2 id="architecture-heading" className="font-serif text-4xl text-[#F4EFE6]">
               Core Instruments
             </h2>
           </div>
@@ -202,20 +190,18 @@ export default function AlgoArtCaseStudy() {
               <CornerTicks />
               <header className="flex flex-col gap-1">
                 <span className="font-mono text-xs tracking-wider uppercase text-[#E8D5B5]">
-                  ENGINE A · ALGTARTAN LAYOUT
+                  ENGINE A · WEAVE &amp; COLOR MAPS
                 </span>
                 <h3 className="font-serif text-2xl text-[#F4EFE6]">
-                  Algorithmic Weave &amp; Canvas Mechanics
+                  O(1) Color Lookup &amp; Grid Optimization
                 </h3>
               </header>
               <p className="text-[15px] leading-relaxed text-[#9BA4C2]">
-                Engineered 2/2 Twill and Basket weave rendering, dynamic thread
-                spacing (<code className="font-mono text-xs text-[#E8D5B5]">threadWeight + threadGap</code>),
-                warp/weft axis controls, and Fisher-Yates randomized thread
-                sorting to avoid visual clumping. Used{" "}
-                <code className="font-mono text-xs text-[#E8D5B5]">Uint8Array</code>{" "}
-                grid structures to reduce memory overhead on dense weaves while
-                fixing floating-point rendering bugs.
+                Replaced costly runtime color filters with pre-generated O(1)
+                hex dictionaries (<code className="font-mono text-xs text-[#E8D5B5]">algTartan.colorMaps</code>)
+                and compact <code className="font-mono text-xs text-[#E8D5B5]">Uint8Array</code>{" "}
+                grid buffers, eliminating frame drops and memory crashes across
+                long-running Fisher-Yates animated weaves.
               </p>
             </article>
 
@@ -223,61 +209,170 @@ export default function AlgoArtCaseStudy() {
               <CornerTicks />
               <header className="flex flex-col gap-1">
                 <span className="font-mono text-xs tracking-wider uppercase text-[#E8D5B5]">
-                  ENGINE B · COLOR PIPELINE
+                  ENGINE B · CREATOR STUDIO WORKFLOW
                 </span>
                 <h3 className="font-serif text-2xl text-[#F4EFE6]">
-                  O(1) Hex Dictionaries &amp; RGB Math
+                  Modular Options &amp; State Integrity
                 </h3>
               </header>
               <p className="text-[15px] leading-relaxed text-[#9BA4C2]">
-                Used pre-generated O(1) hex lookup tables (
-                <code className="font-mono text-xs text-[#E8D5B5]">algTartan.colorMaps</code>)
-                routed through a color wrapper, paired with isolated RGB
-                channel math to avoid carry-over bleed during brightness
-                adjustments, plus a deuteranomaly colorblind-safe shift and
-                wool fuzziness filters.
+                Built a modular Options panel with <code className="font-mono text-xs text-[#E8D5B5]">isCanvasBlank()</code>{" "}
+                export validation, deep-cloned <code className="font-mono text-xs text-[#E8D5B5]">activeDrawingParams</code>{" "}
+                to prevent parameter desync, isolated RGB brightness/deuteranomaly
+                modes, and <code className="font-mono text-xs text-[#E8D5B5]">localStorage</code>{" "}
+                auto-save.
               </p>
             </article>
           </div>
         </section>
 
-        {/* 03 · Studio Workflow & State */}
+        {/* 03 · Curated Gallery: Tartan Specimens */}
         <section
-          aria-labelledby="workflow-heading"
+          aria-labelledby="gallery-heading"
           className="border-t border-[#E8D5B5]/20 pt-10 pb-24"
         >
-          <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
+          <div className="mb-10 flex flex-col justify-between gap-2 sm:flex-row sm:items-end">
+            <div className="flex flex-col gap-1">
+              <span className="font-mono text-xs tracking-[0.16em] uppercase text-[#E8D5B5]">
+                03 · CURATED GALLERY
+              </span>
+              <h2 id="gallery-heading" className="font-serif text-4xl text-[#F4EFE6]">
+                Tartan Specimens
+              </h2>
+            </div>
+            <span className="font-mono text-xs tracking-wider uppercase text-[#9BA4C2]">
+              FIG. 1.2 // TARTAN SPECIMENS
+            </span>
+          </div>
+
+          <div className="grid grid-cols-1 items-stretch gap-8 md:grid-cols-3">
+            {/* Specimen 1: Diagonal Twill */}
+            <article className="relative flex h-full flex-col gap-4 rounded-xs border border-[#E8D5B5]/20 bg-[#131A33]/80 p-5">
+              <CornerTicks />
+              <div className="aspect-square w-full overflow-hidden rounded-xs border border-[#E8D5B5]/20 bg-[#0B1021]">
+                <svg viewBox="0 0 240 240" className="h-full w-full" aria-hidden="true">
+                  <defs>
+                    <pattern
+                      id="spec-twill"
+                      width="32"
+                      height="32"
+                      patternUnits="userSpaceOnUse"
+                      patternTransform="rotate(45)"
+                    >
+                      <rect width="32" height="32" fill="#0B1021" />
+                      <rect x="0" y="0" width="12" height="32" fill="#131A33" />
+                      <rect x="14" y="0" width="4" height="32" fill="#282F49" />
+                      <rect x="20" y="0" width="2" height="32" fill="#E8D5B5" fillOpacity="0.75" />
+                      <rect x="25" y="0" width="1" height="32" fill="#F4EFE6" fillOpacity="0.55" />
+                      <rect x="0" y="14" width="32" height="2" fill="#E8D5B5" fillOpacity="0.45" />
+                    </pattern>
+                  </defs>
+                  <rect width="240" height="240" fill="url(#spec-twill)" />
+                </svg>
+              </div>
+              <div className="flex items-center justify-between gap-2 font-mono text-[11px] tracking-wider uppercase tabular-nums">
+                <span className="text-[#E8D5B5]">SPECIMEN 01 · DIAGONAL TWILL</span>
+                <span className="text-[#9BA4C2]">ALG16-A</span>
+              </div>
+            </article>
+
+            {/* Specimen 2: Houndstooth */}
+            <article className="relative flex h-full flex-col gap-4 rounded-xs border border-[#E8D5B5]/20 bg-[#131A33]/80 p-5">
+              <CornerTicks />
+              <div className="aspect-square w-full overflow-hidden rounded-xs border border-[#E8D5B5]/20 bg-[#0B1021]">
+                <svg viewBox="0 0 240 240" className="h-full w-full" aria-hidden="true">
+                  <defs>
+                    <pattern id="spec-houndstooth" width="32" height="32" patternUnits="userSpaceOnUse">
+                      <rect width="32" height="32" fill="#0B1021" />
+                      <path
+                        d="M0 0 H16 V8 L24 0 H32 V8 L16 24 V32 H8 L0 24 V16 L8 8 H0 Z"
+                        fill="#E8D5B5"
+                        fillOpacity="0.22"
+                        stroke="#E8D5B5"
+                        strokeOpacity="0.55"
+                        strokeWidth="0.7"
+                      />
+                      <rect x="16" y="16" width="16" height="16" fill="#282F49" fillOpacity="0.5" />
+                    </pattern>
+                  </defs>
+                  <rect width="240" height="240" fill="url(#spec-houndstooth)" />
+                </svg>
+              </div>
+              <div className="flex items-center justify-between gap-2 font-mono text-[11px] tracking-wider uppercase tabular-nums">
+                <span className="text-[#E8D5B5]">SPECIMEN 02 · HOUNDSTOOTH</span>
+                <span className="text-[#9BA4C2]">ALG16-B</span>
+              </div>
+            </article>
+
+            {/* Specimen 3: Multi-Thread */}
+            <article className="relative flex h-full flex-col gap-4 rounded-xs border border-[#E8D5B5]/20 bg-[#131A33]/80 p-5">
+              <CornerTicks />
+              <div className="aspect-square w-full overflow-hidden rounded-xs border border-[#E8D5B5]/20 bg-[#0B1021]">
+                <svg viewBox="0 0 240 240" className="h-full w-full" aria-hidden="true">
+                  <defs>
+                    <pattern id="spec-multithread" width="48" height="48" patternUnits="userSpaceOnUse">
+                      <rect width="48" height="48" fill="#0B1021" />
+                      <rect x="4" y="0" width="12" height="48" fill="#131A33" fillOpacity="0.9" />
+                      <rect x="20" y="0" width="6" height="48" fill="#282F49" fillOpacity="0.85" />
+                      <rect x="30" y="0" width="3" height="48" fill="#E8D5B5" fillOpacity="0.85" />
+                      <rect x="38" y="0" width="2" height="48" fill="#F4EFE6" fillOpacity="0.65" />
+                      <rect x="0" y="4" width="48" height="12" fill="#131A33" fillOpacity="0.65" />
+                      <rect x="0" y="20" width="48" height="6" fill="#282F49" fillOpacity="0.6" />
+                      <rect x="0" y="30" width="48" height="3" fill="#E8D5B5" fillOpacity="0.8" />
+                      <rect x="0" y="38" width="48" height="2" fill="#F4EFE6" fillOpacity="0.65" />
+                    </pattern>
+                  </defs>
+                  <rect width="240" height="240" fill="url(#spec-multithread)" />
+                </svg>
+              </div>
+              <div className="flex items-center justify-between gap-2 font-mono text-[11px] tracking-wider uppercase tabular-nums">
+                <span className="text-[#E8D5B5]">SPECIMEN 03 · MULTI-THREAD</span>
+                <span className="text-[#9BA4C2]">ALG16-C</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        {/* 04 · Live Platform Links */}
+        <section
+          aria-labelledby="platform-links-heading"
+          className="border-t border-[#E8D5B5]/20 pt-10 pb-24"
+        >
+          <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-12">
             <div className="flex flex-col gap-1 lg:col-span-4">
               <span className="font-mono text-xs tracking-[0.16em] uppercase text-[#E8D5B5]">
-                03 · STUDIO WORKFLOW
+                04 · LIVE PLATFORM LINKS
               </span>
               <h2
-                id="workflow-heading"
+                id="platform-links-heading"
                 className="font-serif text-4xl text-[#F4EFE6]"
               >
-                Session History &amp; Auto-Save
+                Open in Studio
               </h2>
             </div>
 
-            <div className="flex max-w-prose flex-col gap-5 lg:col-span-8">
-              <p className="text-[15px] leading-relaxed text-[#9BA4C2]">
-                Built a modular{" "}
-                <strong className="font-medium text-[#F4EFE6]">Options</strong>{" "}
-                panel in <code className="font-mono text-xs text-[#E8D5B5]">studio.js</code>{" "}
-                with session snapshot cards (via{" "}
-                <code className="font-mono text-xs text-[#E8D5B5]">toDataURL</code>)
-                and one-click parameter restoration so users can compare
-                iterations cleanly.
-              </p>
-              <p className="text-[15px] leading-relaxed text-[#9BA4C2]">
-                Added <code className="font-mono text-xs text-[#E8D5B5]">isCanvasBlank()</code>{" "}
-                checks so clearing an empty canvas never creates blank history
-                entries, captured a deep JSON clone (
-                <code className="font-mono text-xs text-[#E8D5B5]">activeDrawingParams</code>)
-                on <code className="font-mono text-xs text-[#E8D5B5]">start()</code>{" "}
-                so later UI changes do not overwrite saved snapshots, and wired{" "}
-                <code className="font-mono text-xs text-[#E8D5B5]">localStorage</code>{" "}
-                auto-save across reloads.
+            <div className="flex flex-col gap-4 lg:col-span-8">
+              <div className="flex flex-wrap items-center gap-4">
+                <a
+                  href="https://algoart.org/studio.html"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center rounded-xs border border-[#E8D5B5]/40 bg-[#131A33]/60 px-6 py-3 font-mono text-[13px] tracking-wider text-[#E8D5B5] transition-colors hover:border-[#E8D5B5] hover:bg-[#E8D5B5]/10"
+                >
+                  Launch Creator Studio ↗
+                </a>
+
+                <a
+                  href="https://algoart.org/gallery.html?algid=alg16"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center rounded-xs border border-[#E8D5B5]/40 bg-[#131A33]/60 px-6 py-3 font-mono text-[13px] tracking-wider text-[#E8D5B5] transition-colors hover:border-[#E8D5B5] hover:bg-[#E8D5B5]/10"
+                >
+                  View Live Tartan Gallery ↗
+                </a>
+              </div>
+              <p className="font-mono text-xs tracking-wider text-[#9BA4C2]">
+                Select Tartan (alg16) from the Algorithm List in Creator Studio.
               </p>
             </div>
           </div>
@@ -289,24 +384,24 @@ export default function AlgoArtCaseStudy() {
           className="flex flex-col items-center justify-between gap-4 border-t border-[#E8D5B5]/20 py-10 sm:flex-row"
         >
           <Link
-            href="/"
-            className="inline-flex items-center justify-center rounded-xs border border-[#E8D5B5]/40 bg-[#131A33]/60 px-6 py-3 font-mono text-[13px] tracking-wider text-[#E8D5B5] transition-colors hover:border-[#E8D5B5] hover:bg-[#E8D5B5]/10"
+            href="/#works"
+            className="inline-flex items-center justify-center rounded-xs border border-[#E8D5B5]/40 bg-[#131A33]/60 px-6 py-3 font-mono text-xs tracking-wider text-[#E8D5B5] transition-colors hover:border-[#E8D5B5] hover:bg-[#E8D5B5]/10"
           >
-            ← Back to Portfolio
+            ← Back to All Plates
           </Link>
 
           <Link
-            href="/works/swavi"
-            className="inline-flex items-center justify-center rounded-xs border border-[#E8D5B5]/40 bg-[#131A33]/60 px-6 py-3 font-mono text-[13px] tracking-wider text-[#E8D5B5] transition-colors hover:border-[#E8D5B5] hover:bg-[#E8D5B5]/10"
+            href="/works/fitway"
+            className="inline-flex items-center justify-center rounded-xs border border-[#E8D5B5]/40 bg-[#131A33]/60 px-6 py-3 font-mono text-xs tracking-wider text-[#E8D5B5] transition-colors hover:border-[#E8D5B5] hover:bg-[#E8D5B5]/10"
           >
-            Next: PLATE 02 — Swavi →
+            Next: PLATE 02 — FitWay →
           </Link>
         </section>
       </main>
 
       <footer className="relative z-10 mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 border-t border-[#E8D5B5]/20 px-6 py-8 sm:flex-row md:px-12">
         <span className="font-mono text-xs tracking-wider text-[#9BA4C2]">
-          © 2026 LORRAINE NGUYEN
+          © 2027 LORRAINE NGUYEN · CELESTIAL FIELD NOTES
         </span>
         <div className="flex items-center gap-6 font-mono text-xs tracking-wider text-[#9BA4C2]">
           <a

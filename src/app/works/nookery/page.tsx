@@ -1,40 +1,7 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import Starfield from "@/components/Starfield";
-
-export const metadata: Metadata = {
-  title: "PLATE 02 — Swavi | Lorraine Nguyen",
-  description:
-    "Music-synced concert fashion and live-event outfit social platform featuring SMS venue boards, This-or-That polls, and ticket-stub collections.",
-};
-
-const SPECIMENS = [
-  {
-    src: "/assets/swavi/feed.png",
-    alt: "Swavi Community Feed screen showing Vibe of the Day and This or That outfit poll",
-    label: "FIG. 2.1A · FEED",
-    caption: "Vibe of the Day & This-or-That polls",
-  },
-  {
-    src: "/assets/swavi/drop-a-fit.png",
-    alt: "Swavi Drop a Fit screen with song pairing, ticket-stub event tags, and outfit notes",
-    label: "FIG. 2.1B · DROP A FIT",
-    caption: "Song pairing & #SZIGET2026 tags",
-  },
-  {
-    src: "/assets/swavi/events.png",
-    alt: "Swavi Events screen showing Live Boards Tonight and SMS fit drop callout",
-    label: "FIG. 2.1C · EVENTS",
-    caption: "Live pit boards & SMS #EventTag",
-  },
-  {
-    src: "/assets/swavi/profile.png",
-    alt: "Swavi Profile screen showing Music and Event Compatibility and ticket-stub collections",
-    label: "FIG. 2.1D · PASSPORT",
-    caption: "Sound match & show collections",
-  },
-];
+import NookeryShelfFocus from "@/components/NookeryShelfFocus";
 
 function CornerTicks() {
   return (
@@ -61,12 +28,12 @@ function CornerTicks() {
   );
 }
 
-export default function SwaviCaseStudy() {
+export default function NookeryCaseStudy() {
   return (
     <div className="relative min-h-screen overflow-x-clip bg-[#0B1021] text-[#F4EFE6] selection:bg-[#E8D5B5] selection:text-[#0B1021]">
       <Starfield />
 
-      {/* Subtle Astronomical Meridian Hairlines */}
+      {/* Subtle astronomical meridian hairlines */}
       <div
         aria-hidden="true"
         className="pointer-events-none fixed inset-0 mx-auto max-w-6xl px-6 opacity-20 md:px-12"
@@ -90,9 +57,9 @@ export default function SwaviCaseStudy() {
           <div className="flex items-center gap-6 md:gap-8">
             <Link
               href="/#works"
-              className="inline-flex items-center gap-1.5 font-mono text-xs tracking-wider text-[#9BA4C2] transition-colors hover:text-[#E8D5B5]"
+              className="inline-flex items-center gap-1.5 font-mono text-xs tracking-wider uppercase text-[#9BA4C2] transition-colors hover:text-[#E8D5B5]"
             >
-              <ArrowLeft className="h-3.5 w-3.5" />
+              <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
               <span>ALL PLATES</span>
             </Link>
             <a
@@ -112,19 +79,19 @@ export default function SwaviCaseStudy() {
         <section aria-labelledby="case-title" className="pt-8 pb-10">
           <div className="flex max-w-3xl flex-col gap-4">
             <span className="font-mono text-xs tracking-[0.16em] uppercase text-[#E8D5B5]">
-              PLATE 02 · FOLIO CASE STUDY
+              PLATE 03 · FOLIO CASE STUDY
             </span>
 
             <h1
               id="case-title"
               className="font-serif text-5xl leading-[1.05] tracking-tight text-[#F4EFE6] md:text-[72px]"
             >
-              Swavi
+              Nookery
             </h1>
 
             <p className="max-w-prose font-serif text-2xl italic leading-snug text-[#9BA4C2] md:text-[30px]">
-              Music-synced concert fashion and live-event outfit social platform
-              featuring SMS venue boards and ticket-stub collections.
+              A cozy, interactive digital bookshelf for placing real books on
+              wooden shelves, styling with trinkets, and rearranging by hand.
             </p>
           </div>
 
@@ -134,94 +101,40 @@ export default function SwaviCaseStudy() {
               <span className="font-mono text-xs tracking-wider uppercase text-[#9BA4C2]">
                 TIMELINE
               </span>
-              <span className="font-mono text-[13px] text-[#F4EFE6] tabular-nums">
-                2026
+              <span className="font-mono text-sm tabular-nums text-[#F4EFE6]">
+                2026–2027
               </span>
             </div>
             <div className="flex flex-col gap-1 py-4 lg:px-6">
               <span className="font-mono text-xs tracking-wider uppercase text-[#9BA4C2]">
                 ROLE
               </span>
-              <span className="font-mono text-[13px] text-[#F4EFE6]">
-                Brand &amp; Product Designer
+              <span className="font-mono text-sm text-[#F4EFE6]">
+                Creator &amp; Developer
               </span>
             </div>
             <div className="flex flex-col gap-1 py-4 lg:px-6">
               <span className="font-mono text-xs tracking-wider uppercase text-[#9BA4C2]">
-                DISCIPLINE
+                INTERACTIONS
               </span>
-              <span className="font-mono text-[13px] text-[#F4EFE6]">
-                Branding · UI/UX · Next.js
+              <span className="font-mono text-sm text-[#F4EFE6]">
+                HTML5 Drag &amp; Drop · localStorage
               </span>
             </div>
             <div className="flex flex-col gap-1 py-4 lg:pl-6">
               <span className="font-mono text-xs tracking-wider uppercase text-[#9BA4C2]">
-                ARTIFACTS
+                INSTRUMENTS
               </span>
-              <span className="font-mono text-[13px] text-[#E8D5B5]">
-                4 Core Mobile Flows
+              <span className="font-mono text-sm text-[#E8D5B5]">
+                React · Vite · CSS3 · Open Library API
               </span>
             </div>
           </div>
         </section>
 
-        {/* 4-Up Mobile UI Specimen Plate */}
+        {/* Celestial Plate Focus: Interactive Bookshelf Workspace */}
         <section aria-labelledby="plate-focus-heading" className="pb-24">
-          <div className="relative rounded-xs border border-[#E8D5B5]/20 bg-[#131A33]/80 p-6 md:p-8">
-            <CornerTicks />
-
-            {/* Centered Outlined Four-Point Star on Plate Top Rule */}
-            <div
-              aria-hidden="true"
-              className="pointer-events-none absolute -top-3 left-1/2 flex -translate-x-1/2 items-center justify-center bg-[#0B1021] px-3"
-            >
-              <svg viewBox="0 0 24 24" className="h-5 w-5 text-[#E8D5B5]/75">
-                <path
-                  d="M 12 2 Q 12 12 22 12 Q 12 12 12 22 Q 12 12 2 12 Q 12 12 12 2 Z"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1"
-                />
-              </svg>
-            </div>
-
-            <header className="mb-8 flex flex-col justify-between gap-2 sm:flex-row sm:items-center">
-              <h2
-                id="plate-focus-heading"
-                className="font-mono text-xs tracking-wider uppercase text-[#E8D5B5]"
-              >
-                FIG. 2.1 // CONCERT PASSPORT &amp; LIVE FIT FEED SPECIMENS
-              </h2>
-              <span className="font-mono text-xs tracking-wider text-[#9BA4C2] tabular-nums">
-                MOBILE SYSTEM · 4 SCREENS
-              </span>
-            </header>
-
-            <div className="grid grid-cols-1 items-stretch gap-6 sm:grid-cols-2 lg:grid-cols-4">
-              {SPECIMENS.map((item) => (
-                <figure
-                  key={item.label}
-                  className="flex flex-col gap-3 rounded-xs border border-[#E8D5B5]/15 bg-[#0B1021] p-4"
-                >
-                  <div className="w-full overflow-hidden rounded-xs border border-[#E8D5B5]/10 bg-[#0B1021]">
-                    <img
-                      src={item.src}
-                      alt={item.alt}
-                      className="h-auto w-full object-cover"
-                    />
-                  </div>
-                  <figcaption className="flex flex-col gap-1 pt-1">
-                    <span className="font-mono text-xs tracking-wider uppercase text-[#E8D5B5]">
-                      {item.label}
-                    </span>
-                    <span className="text-[13px] leading-snug text-[#9BA4C2]">
-                      {item.caption}
-                    </span>
-                  </figcaption>
-                </figure>
-              ))}
-            </div>
-          </div>
+            <NookeryShelfFocus />
         </section>
 
         {/* 01 · Premise */}
@@ -229,7 +142,7 @@ export default function SwaviCaseStudy() {
           aria-labelledby="premise-heading"
           className="border-t border-[#E8D5B5]/20 pt-10 pb-24"
         >
-          <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
+          <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
             <div className="flex flex-col gap-1 lg:col-span-4">
               <span className="font-mono text-xs tracking-[0.16em] uppercase text-[#E8D5B5]">
                 01 · PREMISE
@@ -238,40 +151,41 @@ export default function SwaviCaseStudy() {
                 id="premise-heading"
                 className="font-serif text-4xl text-[#F4EFE6]"
               >
-                Dressing for the Setlist
+                Beyond Reading Spreadsheets
               </h2>
             </div>
 
-            <div className="flex max-w-prose flex-col gap-5 lg:col-span-8">
+            <div className="flex max-w-prose flex-col gap-6 lg:col-span-8">
               <p className="text-lg leading-relaxed text-[#F4EFE6]">
-                Concert outfits carry as much memory as the setlist itself, yet
-                most social feeds scatter them across ephemeral stories without
-                musical or venue context.
+                Most reading trackers reduce a personal library to rows of
+                dates, star ratings, and progress bars—stripping away the
+                tactile warmth of browsing your own shelves.
               </p>
               <p className="text-[15px] leading-relaxed text-[#9BA4C2]">
-                Swavi anchors every look to a track, a tour stop, and a shared
-                community prompt—combining pre-show This-or-That polls with
-                frictionless SMS pit boards and archival ticket-stub
-                collections.
+                Nookery replaces rigid tables with a quiet, decoratable wooden
+                shelf. Real books fetched from Open Library sit beside potted
+                plants, candles, mugs, a sleeping cat, and a vintage clock,
+                letting readers curate their collection visually and rearrange
+                every item by hand.
               </p>
             </div>
           </div>
         </section>
 
-        {/* 02 · Product Mechanics */}
+        {/* 02 · System Architecture */}
         <section
-          aria-labelledby="flows-heading"
+          aria-labelledby="architecture-heading"
           className="border-t border-[#E8D5B5]/20 pt-10 pb-24"
         >
           <div className="mb-10 flex flex-col gap-1">
             <span className="font-mono text-xs tracking-[0.16em] uppercase text-[#E8D5B5]">
-              02 · PRODUCT MECHANICS
+              02 · SYSTEM ARCHITECTURE
             </span>
             <h2
-              id="flows-heading"
+              id="architecture-heading"
               className="font-serif text-4xl text-[#F4EFE6]"
             >
-              Key Interactions
+              Shelf Mechanics
             </h2>
           </div>
 
@@ -280,18 +194,16 @@ export default function SwaviCaseStudy() {
               <CornerTicks />
               <header className="flex flex-col gap-1">
                 <span className="font-mono text-xs tracking-wider uppercase text-[#E8D5B5]">
-                  FLOW A · LIVE VENUE BOARDS
+                  ENGINE A · LIVE METADATA &amp; SPINE SCALING
                 </span>
                 <h3 className="font-serif text-2xl text-[#F4EFE6]">
-                  SMS-to-Board Pit Drops
+                  Open Library API &amp; Dynamic Spines
                 </h3>
               </header>
               <p className="text-[15px] leading-relaxed text-[#9BA4C2]">
-                Concertgoers text a fit photo with an{" "}
-                <code className="font-mono text-xs text-[#E8D5B5]">#EventTag</code>
-                —such as <code className="font-mono text-xs text-[#E8D5B5]">#SZIGET2026</code>
-                —to post straight onto the live venue board without navigating a
-                heavy upload flow in crowded signal.
+                Fetches titles, authors, page counts, and cover art in real
+                time, automatically scaling each book&apos;s spine width
+                proportionally to its page count.
               </p>
             </article>
 
@@ -299,18 +211,59 @@ export default function SwaviCaseStudy() {
               <CornerTicks />
               <header className="flex flex-col gap-1">
                 <span className="font-mono text-xs tracking-wider uppercase text-[#E8D5B5]">
-                  FLOW B · CONCERT PASSPORT
+                  ENGINE B · SPATIAL STATE &amp; PERSISTENCE
                 </span>
                 <h3 className="font-serif text-2xl text-[#F4EFE6]">
-                  Sound Match &amp; Stub Archives
+                  Drag-and-Drop &amp; localStorage
                 </h3>
               </header>
               <p className="text-[15px] leading-relaxed text-[#9BA4C2]">
-                Profiles pair Music &amp; Event Compatibility meters (Sound Match
-                and Event Vibe Match) with stacked ticket-stub collections
-                across Sziget Festival, Boiler Room, and Coachella.
+                Uses the native HTML5 Drag and Drop API for reordering books and
+                trinkets across shelves with live drop-target highlights,
+                persisting custom layouts automatically in browser{" "}
+                <code className="font-mono text-xs text-[#E8D5B5]">localStorage</code>.
               </p>
             </article>
+          </div>
+        </section>
+
+        {/* 03 · Links */}
+        <section
+          aria-labelledby="links-heading"
+          className="border-t border-[#E8D5B5]/20 pt-10 pb-20"
+        >
+          <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
+            <div className="flex flex-col gap-1 lg:col-span-4">
+              <span className="font-mono text-xs tracking-[0.16em] uppercase text-[#E8D5B5]">
+                03 · LINKS
+              </span>
+              <h2
+                id="links-heading"
+                className="font-serif text-4xl text-[#F4EFE6]"
+              >
+                Explore Nookery
+              </h2>
+            </div>
+
+            <div className="flex flex-wrap items-center gap-4 lg:col-span-8">
+              <a
+                href="https://nookery-bookshelf.vercel.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center rounded-xs border border-[#E8D5B5]/40 bg-[#131A33]/60 px-6 py-3 font-mono text-[13px] tracking-wider text-[#E8D5B5] transition-colors hover:border-[#E8D5B5] hover:bg-[#E8D5B5]/10"
+              >
+                Live Demo ↗
+              </a>
+
+              <a
+                href="https://github.com/ktnguyenx/nookery-bookshelf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center rounded-xs border border-[#E8D5B5]/40 bg-[#131A33]/60 px-6 py-3 font-mono text-[13px] tracking-wider text-[#E8D5B5] transition-colors hover:border-[#E8D5B5] hover:bg-[#E8D5B5]/10"
+              >
+                GitHub Repository ↗
+              </a>
+            </div>
           </div>
         </section>
 
@@ -320,24 +273,24 @@ export default function SwaviCaseStudy() {
           className="flex flex-col items-center justify-between gap-4 border-t border-[#E8D5B5]/20 py-10 sm:flex-row"
         >
           <Link
-            href="/works/algoart"
-            className="inline-flex items-center justify-center rounded-xs border border-[#E8D5B5]/40 bg-[#131A33]/60 px-6 py-3 font-mono text-[13px] tracking-wider text-[#E8D5B5] transition-colors hover:border-[#E8D5B5] hover:bg-[#E8D5B5]/10"
+            href="/works/fitway"
+            className="inline-flex items-center justify-center rounded-xs border border-[#E8D5B5]/40 bg-[#131A33]/60 px-6 py-3 font-mono text-xs tracking-wider text-[#E8D5B5] transition-colors hover:border-[#E8D5B5] hover:bg-[#E8D5B5]/10"
           >
-            ← Previous: PLATE 01 — AlgoArt
+            ← Previous: PLATE 02 — FitWay
           </Link>
 
           <Link
-            href="/works/resume-analyzer"
-            className="inline-flex items-center justify-center rounded-xs border border-[#E8D5B5]/40 bg-[#131A33]/60 px-6 py-3 font-mono text-[13px] tracking-wider text-[#E8D5B5] transition-colors hover:border-[#E8D5B5] hover:bg-[#E8D5B5]/10"
+            href="/works/obsidian-plugin"
+            className="inline-flex items-center justify-center rounded-xs border border-[#E8D5B5]/40 bg-[#131A33]/60 px-6 py-3 font-mono text-xs tracking-wider text-[#E8D5B5] transition-colors hover:border-[#E8D5B5] hover:bg-[#E8D5B5]/10"
           >
-            Next: PLATE 03 — Resume Analyzer →
+            Next: PLATE 04 — Obsidian →
           </Link>
         </section>
       </main>
 
       <footer className="relative z-10 mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 border-t border-[#E8D5B5]/20 px-6 py-8 sm:flex-row md:px-12">
         <span className="font-mono text-xs tracking-wider text-[#9BA4C2]">
-          © 2026 LORRAINE NGUYEN
+          © 2027 LORRAINE NGUYEN · CELESTIAL FIELD NOTES
         </span>
         <div className="flex items-center gap-6 font-mono text-xs tracking-wider text-[#9BA4C2]">
           <a

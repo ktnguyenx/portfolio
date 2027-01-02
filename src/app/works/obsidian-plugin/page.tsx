@@ -246,113 +246,28 @@ export default function ObsidianPluginPage() {
               {/* Left: Constellation Graph Index */}
               <div className="relative flex h-72 items-center justify-center overflow-hidden rounded-xs border border-[#E8D5B5]/15 bg-[#0B1021] p-6 lg:col-span-7">
                 <svg viewBox="0 0 520 240" className="h-full w-full" aria-hidden="true">
-                  {/* Constellation Backlink Edges */}
-                  <line
-                    x1="110"
-                    y1="68"
-                    x2="256"
-                    y2="118"
-                    stroke="#E8D5B5"
-                    strokeOpacity="0.35"
-                    strokeWidth="0.85"
-                  />
-                  <line
-                    x1="256"
-                    y1="118"
-                    x2="404"
-                    y2="64"
-                    stroke="#E8D5B5"
-                    strokeOpacity="0.35"
-                    strokeWidth="0.85"
-                  />
-                  <line
-                    x1="256"
-                    y1="118"
-                    x2="364"
-                    y2="184"
-                    stroke="#E8D5B5"
-                    strokeOpacity="0.35"
-                    strokeWidth="0.85"
-                  />
-                  <line
-                    x1="110"
-                    y1="68"
-                    x2="156"
-                    y2="178"
-                    stroke="#E8D5B5"
-                    strokeOpacity="0.25"
-                    strokeWidth="0.75"
-                    strokeDasharray="2 3"
-                  />
-                  <line
-                    x1="156"
-                    y1="178"
-                    x2="364"
-                    y2="184"
-                    stroke="#E8D5B5"
-                    strokeOpacity="0.20"
-                    strokeWidth="0.75"
-                    strokeDasharray="2 4"
-                  />
+                  <line x1="110" y1="68" x2="256" y2="118" stroke="#E8D5B5" strokeOpacity="0.35" strokeWidth="0.85" />
+                  <line x1="256" y1="118" x2="404" y2="64" stroke="#E8D5B5" strokeOpacity="0.35" strokeWidth="0.85" />
+                  <line x1="256" y1="118" x2="364" y2="184" stroke="#E8D5B5" strokeOpacity="0.35" strokeWidth="0.85" />
+                  <line x1="110" y1="68" x2="156" y2="178" stroke="#E8D5B5" strokeOpacity="0.25" strokeWidth="0.75" strokeDasharray="2 3" />
+                  <line x1="156" y1="178" x2="364" y2="184" stroke="#E8D5B5" strokeOpacity="0.20" strokeWidth="0.75" strokeDasharray="2 4" />
 
-                  {/* Satellite Vault Nodes */}
-                  <circle
-                    cx="110"
-                    cy="68"
-                    r="6"
-                    fill="#0B1021"
-                    stroke="#E8D5B5"
-                    strokeOpacity="0.7"
-                    strokeWidth="1"
-                  />
-                  <circle
-                    cx="404"
-                    cy="64"
-                    r="5"
-                    fill="#0B1021"
-                    stroke="#E8D5B5"
-                    strokeOpacity="0.7"
-                    strokeWidth="1"
-                  />
-                  <circle
-                    cx="364"
-                    cy="184"
-                    r="5"
-                    fill="#0B1021"
-                    stroke="#E8D5B5"
-                    strokeOpacity="0.6"
-                    strokeWidth="1"
-                  />
+                  <circle cx="110" cy="68" r="6" fill="#0B1021" stroke="#E8D5B5" strokeOpacity="0.7" strokeWidth="1" />
+                  <circle cx="404" cy="64" r="5" fill="#0B1021" stroke="#E8D5B5" strokeOpacity="0.7" strokeWidth="1" />
+                  <circle cx="364" cy="184" r="5" fill="#0B1021" stroke="#E8D5B5" strokeOpacity="0.6" strokeWidth="1" />
                   <circle cx="156" cy="178" r="4" fill="#E8D5B5" fillOpacity="0.5" />
 
-                  {/* Active Focal Node */}
-                  <circle
-                    cx={activeSample.cx}
-                    cy={activeSample.cy}
-                    r="16"
-                    fill="none"
-                    stroke="#E8D5B5"
-                    strokeOpacity="0.35"
-                    strokeWidth="0.8"
-                    strokeDasharray="2 3"
-                  />
+                  <circle cx={activeSample.cx} cy={activeSample.cy} r="16" fill="none" stroke="#E8D5B5" strokeOpacity="0.35" strokeWidth="0.8" strokeDasharray="2 3" />
                   <circle cx={activeSample.cx} cy={activeSample.cy} r="8" fill="#E8D5B5" />
 
-                  {/* Monospace Graph Labels */}
-                  <text
-                    x="72"
-                    y="48"
-                    fill="#9BA4C2"
-                    fontFamily="'Space Mono', monospace"
-                    fontSize="9"
-                  >
+                  <text x="72" y="48" fill="#9BA4C2" fontFamily="var(--font-mono), monospace" fontSize="9">
                     [[Pattern Math]]
                   </text>
                   <text
                     x="218"
                     y="92"
                     fill={selectedIdx === 0 ? "#E8D5B5" : "#9BA4C2"}
-                    fontFamily="'Space Mono', monospace"
+                    fontFamily="var(--font-mono), monospace"
                     fontSize="9.5"
                   >
                     [[Shader Notes]]
@@ -361,7 +276,7 @@ export default function ObsidianPluginPage() {
                     x="366"
                     y="46"
                     fill={selectedIdx === 1 ? "#E8D5B5" : "#9BA4C2"}
-                    fontFamily="'Space Mono', monospace"
+                    fontFamily="var(--font-mono), monospace"
                     fontSize="9"
                   >
                     [[AlgoArt Studio]]
@@ -370,7 +285,7 @@ export default function ObsidianPluginPage() {
                     x="330"
                     y="206"
                     fill={selectedIdx === 2 ? "#E8D5B5" : "#9BA4C2"}
-                    fontFamily="'Space Mono', monospace"
+                    fontFamily="var(--font-mono), monospace"
                     fontSize="9"
                   >
                     [[Combinatorics]]
@@ -425,7 +340,7 @@ export default function ObsidianPluginPage() {
           </div>
         </section>
 
-        {/* Editorial Narrative: 01 Premise */}
+        {/* 01 · Premise */}
         <section
           aria-labelledby="premise-heading"
           className="border-t border-[#E8D5B5]/20 pt-10 pb-24"
@@ -435,32 +350,29 @@ export default function ObsidianPluginPage() {
               <span className="font-mono text-xs tracking-[0.16em] uppercase text-[#E8D5B5]">
                 01 · PREMISE
               </span>
-              <h2
-                id="premise-heading"
-                className="font-serif text-4xl text-[#F4EFE6]"
-              >
-                Frictionless Backlinks
+              <h2 id="premise-heading" className="font-serif text-4xl text-[#F4EFE6]">
+                Keeping Notes Connected
               </h2>
             </div>
 
             <div className="flex max-w-prose flex-col gap-6 lg:col-span-8">
               <p className="text-lg leading-relaxed text-[#F4EFE6]">
-                As a personal Markdown vault scales past hundreds of notes,
-                manually remembering and wrapping every recurring concept in{" "}
+                As a personal Markdown vault scales past 500 notes, manually
+                wrapping recurring concepts in{" "}
                 <code className="font-mono text-sm text-[#E8D5B5]">[[brackets]]</code>{" "}
-                interrupts writing flow and leaves related ideas isolated.
+                breaks writing flow and leaves related ideas isolated.
               </p>
               <p className="text-[15px] leading-relaxed text-[#9BA4C2]">
-                Obsidian Phrase Linker automates bi-directional relationship
-                mapping directly inside the editor—scanning active notes against
-                existing vault titles and aliases while maintaining a lightweight
-                cache so linking stays instant even across 500+ Markdown files.
+                Obsidian Phrase Linker automates bi-directional wikilink
+                discovery directly inside the editor—scanning active notes
+                against vault titles and aliases using a lightweight in-memory
+                cache so linking stays instant.
               </p>
             </div>
           </div>
         </section>
 
-        {/* System Architecture: 2-Column Editorial Plates */}
+        {/* 02 · System Architecture */}
         <section
           aria-labelledby="architecture-heading"
           className="border-t border-[#E8D5B5]/20 pt-10 pb-24"
@@ -469,10 +381,7 @@ export default function ObsidianPluginPage() {
             <span className="font-mono text-xs tracking-[0.16em] uppercase text-[#E8D5B5]">
               02 · SYSTEM ARCHITECTURE
             </span>
-            <h2
-              id="architecture-heading"
-              className="font-serif text-4xl text-[#F4EFE6]"
-            >
+            <h2 id="architecture-heading" className="font-serif text-4xl text-[#F4EFE6]">
               Vault Mechanics
             </h2>
           </div>
@@ -508,9 +417,9 @@ export default function ObsidianPluginPage() {
                 </h3>
               </header>
               <p className="text-[15px] leading-relaxed text-[#9BA4C2]">
-                Maintains an in-memory lookup index synchronized with Obsidian&apos;s
-                vault events, avoiding redundant full-vault scans across 500+
-                Markdown files whenever notes are edited or renamed.
+                Maintains an in-memory lookup index synchronized with
+                Obsidian&apos;s vault events, avoiding redundant full-vault scans
+                across 500+ Markdown files whenever notes are edited or renamed.
               </p>
             </article>
           </div>
@@ -519,27 +428,27 @@ export default function ObsidianPluginPage() {
         {/* Plate Navigation Strip */}
         <section
           aria-label="Plate Navigation"
-          className="flex flex-col items-center justify-between gap-4 border-t border-[#E8D5B5]/20 py-8 sm:flex-row"
+          className="flex flex-col items-center justify-between gap-4 border-t border-[#E8D5B5]/20 py-10 sm:flex-row"
         >
           <Link
-            href="/works/resume-analyzer"
+            href="/works/nookery"
             className="inline-flex items-center justify-center rounded-xs border border-[#E8D5B5]/40 bg-[#131A33]/60 px-6 py-3 font-mono text-xs tracking-wider text-[#E8D5B5] transition-colors hover:border-[#E8D5B5] hover:bg-[#E8D5B5]/10"
           >
-            ← Previous: PLATE 03 — Resume Analyzer
+            ← Previous: PLATE 03 — Nookery
           </Link>
 
           <Link
-            href="/works/fitway"
+            href="/#works"
             className="inline-flex items-center justify-center rounded-xs border border-[#E8D5B5]/40 bg-[#131A33]/60 px-6 py-3 font-mono text-xs tracking-wider text-[#E8D5B5] transition-colors hover:border-[#E8D5B5] hover:bg-[#E8D5B5]/10"
           >
-            Next: PLATE 05 — FitWay →
+            Back to All Plates →
           </Link>
         </section>
       </main>
 
       <footer className="relative z-10 mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 border-t border-[#E8D5B5]/20 px-6 py-8 sm:flex-row md:px-12">
         <span className="font-mono text-xs tracking-wider text-[#9BA4C2]">
-          © 2026 LORRAINE NGUYEN
+          © 2027 LORRAINE NGUYEN · CELESTIAL FIELD NOTES
         </span>
         <div className="flex items-center gap-6 font-mono text-xs tracking-wider text-[#9BA4C2]">
           <a
